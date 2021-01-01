@@ -115,5 +115,5 @@
 * South Africa
 * Tanzania
 * Uganda
-* Zambia
+* [ALPR for Zambia](https://platerecognizer.com/?utm_source=github&utm_medium=website)
 
