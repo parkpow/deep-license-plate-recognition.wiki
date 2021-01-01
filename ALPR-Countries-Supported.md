@@ -1,9 +1,9 @@
-# Our Automatic License Plate Recognition (ALPR) or Automatic Number Plate Recognition (ANPR) Software supports the following countries:
+# ALPP, ANPR Countries Supported:
 
-## ALPR for AMERICAS:
+## ALPR for Americas:
 * Argentina
 * Bolivia
-* Brazil*
+* [ANPR for Brazil](https://platerecognizer.com/anpr-for-brazil/?utm_source=github&utm_medium=website)*
 * Canada
 * Chile
 * Colombia
@@ -14,11 +14,11 @@
 * Paraguay
 * Peru
 * Suriname
-* USA*
+* [ALPR for USA](https://platerecognizer.com/alpr-for-usa/?utm_source=github&utm_medium=website)
 * Uraguay
 * Venezuela
 
-## ANPR for WEST EUROPE:
+## ANPR for West Europe:
 * Andorra
 * Austria
 * Belgium
@@ -39,7 +39,7 @@
 * Switzerland
 * UK
 
-## ANPR for SOUTH EUROPE:
+## ANPR for South Europe:
 * Albania
 * Bosnia, Herz
 * Croatia
@@ -57,7 +57,7 @@
 * Slovenia
 * Turkey
 
-## ANPR for EAST EUROPE:
+## ANPR for East Europe:
 * Armenia
 * Azerbaijan
 * Belarus
@@ -74,11 +74,11 @@
 * Russian
 * Ukraine
 
-## ANPR for ASIA, AUSTRALIA:
+## ANPR for Asia, Australia:
 * Australia*
 * Brunei
 * Hong Kong
-* India
+* India[ANPR for India](https://platerecognizer.com/anpr-for-india/?utm_source=github&utm_medium=website)
 * Indonesia
 * Israel
 * Jordan
@@ -96,7 +96,7 @@
 * UAE
 * Vietnam
 
-## ALPR for C AMERICA, AFRICA:
+## ALPR for Central America and Africa:
 * Angola
 * Belize
 * Botswana
