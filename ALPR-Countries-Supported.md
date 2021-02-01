@@ -78,7 +78,7 @@
 * Australia*
 * Brunei
 * Hong Kong
-* India[ANPR for India](https://platerecognizer.com/anpr-for-india/?utm_source=github&utm_medium=website)
+* [ANPR for India](https://platerecognizer.com/anpr-for-india/?utm_source=github&utm_medium=website)
 * Indonesia
 * Israel
 * Jordan
